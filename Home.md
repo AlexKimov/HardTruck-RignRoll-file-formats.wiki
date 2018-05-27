@@ -6,7 +6,7 @@
 
 ***
 ## Hard Truck 2 files specifications
-[.b3D File Description](https://github.com/AlexKimov/HT2-RnR-tools/wiki/b3D-File-Format)
+[.b3D Format Description](https://github.com/AlexKimov/HT2-RnR-tools/wiki/b3D-File-Format)
 
 ## RignRoll game files specifications
-.wmd File Description
+.wmd Format Description
