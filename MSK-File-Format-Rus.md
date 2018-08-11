@@ -8,7 +8,7 @@
 
 **Ссылки**
 
-Шаблон формата MSK для 010 Editor. Открыть
+Шаблон формата MSK для 010 Editor. [Открыть](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/blob/master/formats/templates/MSK.bt)
 
 ## Оглавление
 **1.** [Введение](#Введение)
