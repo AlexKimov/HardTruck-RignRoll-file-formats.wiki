@@ -149,6 +149,11 @@
 | 14   | att    | Д1 |     | 
 | 14   | coord   | Д1 |     | 
 | 15   | env   | Д1 |     | 
+| 16   | notilev   | Д2 |     | 
+| 17   | notileu   | Д2 |     | 
+| 18   | bumpcoord   | Д2 |     | 
+| 19   | alphamirr   | Д2 |     | 
+| 20   | itx   | Д2 |     |
  
 ### 3.8 Секция SOUNDS 
 
