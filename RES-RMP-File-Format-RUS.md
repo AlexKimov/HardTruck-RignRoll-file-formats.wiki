@@ -137,14 +137,14 @@
 | 2   | specular    |     |
 | 3   | col    |     |
 | 4   | transp  |     |
-| 5   | tex    |     |
+| 5   | tex    |  |
 | 6   | ttx   |     |
-| 7   | rot   |     |
-| 8   | RotPoint   |     |
+| 7   | rot   | Угол поворота  |
+| 8   | RotPoint   | Координаты центра вращения    |
 | 9   | power    |     | 
 | 10   | noz    |     | 
 | 11   | nof    |     | 
-| 12   | notile    |     | 
+| 12   | notile    | Без тайлинга  | 
 | 13   | move    |     | 
 | 14   | att    |     | 
 | 14   | coord    |     | 
