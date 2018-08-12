@@ -9,10 +9,6 @@
 | 5 | **RPM/RES** | Ресурсы игры: текстуры, звуки и т.д. | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/RES-RMP-File-Format-RUS)  |
 | 6 | **WAY** | Пути транспорта | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/WAY-File-Format-Rus)  |
 
-## Игра Дальнобойщики 3
-
 ***
-## Hard Truck 2 files specifications
+#### Hard Truck Road To Victory Hard Truck 2 King Of The Road files specifications
 [.b3D Format Description](https://github.com/AlexKimov/HT2-RnR-tools/wiki/b3D-File-Format)
-
-## RignRoll game files specifications
