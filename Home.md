@@ -10,7 +10,7 @@
 | 6 | **WAY** | Пути транспорта | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/WAY-File-Format-Rus)  |
 
 ***
-#### Hard Truck Road To Victory Hard Truck 2 King Of The Road
+#### Hard Truck Road To Victory, Hard Truck 2 King Of The Road
 | № | Формат |  Описание  | Описание формата |
 | :-- | :--  |  :-- | :-- |
 | 1 | **b3D** |  3d models, game logic objects | [Wiki page]([.b3D Format Description](https://github.com/AlexKimov/HT2-RnR-tools/wiki/b3D-File-Format))  |
