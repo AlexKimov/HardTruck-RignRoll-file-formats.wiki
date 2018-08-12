@@ -7,7 +7,7 @@
 | 3 | **PLM** | Палитра | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/PLM-File-Format-RUS)  |
 | 4 | **TXR** | Текстура |  [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/TXR-File-Format-RUS)  | 
 | 5 | **RPM/RES** | Ресурсы игры: текстуры, звуки и т.д. | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/RES-RMP-File-Format-RUS)  |
-| 6 | **WAY** | Ресурсы игры: текстуры, звуки и т.д. | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/WAY-File-Format-Rus)  |
+| 6 | **WAY** | Пути транспорта | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/WAY-File-Format-Rus)  |
 
 ## Игра Дальнобойщики 3
 
