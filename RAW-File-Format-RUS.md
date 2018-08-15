@@ -1,3 +1,7 @@
+# Описание бинарного формата RAW
+
+###### Date: 2018.08 | Version: 0.1 | Авторы: Александр Евдокимов
+
 **Ссылки**
 
 Скрипт для перевода из формата **RAW** в формат изображения **BMP** 010 Editor. [Открыть](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/blob/master/scripts/RawToBMP.1sc)
