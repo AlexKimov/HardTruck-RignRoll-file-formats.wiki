@@ -6,7 +6,7 @@
 | 2 | **MSK** |  Файлы масок | [WIKI ](https://github.com/AlexKimov/HT2-RnR-tools/wiki/MSK-File-Format-Rus)  |
 | 3 | **PLM** | Палитра | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/PLM-File-Format-RUS)  |
 | 4 | **TXR** | Текстура |  [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/TXR-File-Format-RUS)  | 
-| 5 | **RES/RMP** | Пути транспорта | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/RES-RMP-File-Format-Rus)  |
+| 5 | **RES/RMP** | Архив ресурсов | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/RES-RMP-File-Format-Rus)  |
 | 6 | **RAW** | Карты высот | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/RAW-File-Format-RUS)  |
 | 7 | **WAY** | Пути транспорта | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/WAY-File-Format-Rus)  |
 
