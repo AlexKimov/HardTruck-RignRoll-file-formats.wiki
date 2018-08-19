@@ -81,7 +81,7 @@
 | №   | Секция                      | Ссылки |
 | :-- | :-------------------------- | :---   | 
 | 1   | Строка-идентификатор TEXTUREFILES |        |
-| 2   | Файлы в формате .txr |        |
+| 2   | Файлы в формате .txr |   [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/TXR-File-Format-RUS)     |
   
 ### 3.3 Секция PALETTEFILES
 
@@ -89,7 +89,7 @@
 | №   | Секция                      | Ссылки |
 | :-- | :-------------------------- | :---   | 
 | 1   | Строка-идентификатор PALETTEFILES |        |
-| 2   | Файл в формате .plm |        |
+| 2   | Файл в формате .plm |  [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/PLM-File-Format-Rus)  |
 
 ### 3.4 Секция SOUNDFILES
 
@@ -105,7 +105,7 @@
 | №   | Секция                      | Ссылки |
 | :-- | :-------------------------- | :---   | 
 | 1   | Строка-идентификатор BACKFILES  |        |
-| 2   | Файлы в формате .txr |        |
+| 2   | Файлы в формате .txr |  [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/TXR-File-Format-RUS)  |
   
 ### 3.6 Секция MASKFILES
 
@@ -113,7 +113,7 @@
 | №   | Секция                      | Ссылки |
 | :-- | :-------------------------- | :---   | 
 | 1   | Строка-идентификатор MASKFILES  |        |
-| 2   | Файлы в формате .msk |        |
+| 2   | Файлы в формате .msk |  [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/MSK-File-Format-Rus)      |
 
 ### 3.7 Секция MATERIALS  
 
