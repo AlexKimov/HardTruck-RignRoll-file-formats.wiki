@@ -6,7 +6,8 @@
 
 **Ссылки**
 
-Шаблон формата TXR для 010 Editor. [Открыть](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/blob/master/formats/templates/TXR.bt)
+* Шаблон формата TXR для 010 Editor. [Открыть](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/blob/master/formats/templates/TXR.bt)
+* [Скрипт 010 Editor](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/blob/master/scripts/TXRtoBMP.1sc) для конвертирования .txr файлов игры в формат .bmp (Дальнобойщики 2) или .tga (Дальнобойщики 1).
 
 ## Оглавление
 **1.** [Введение](#Введение)
