@@ -8,7 +8,8 @@
 | 4 | **TXR** | Текстура |  [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/TXR-File-Format-RUS)  | 
 | 5 | **RES/RMP** | Архив ресурсов | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/RES-RMP-File-Format-Rus)  |
 | 6 | **RAW** | Карты высот | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/RAW-File-Format-RUS)  |
-| 7 | **WAY** | Пути транспорта | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/WAY-File-Format-Rus)  |
+| 7 | **TECH** | Параметры транспорта и динамических объектов | [TECH](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/TECH-File-Format-Rus)  |
+| 8 | **WAY** | Пути транспорта | [WIKI](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/wiki/WAY-File-Format-Rus)  |
 
 ***
 #### Hard Truck Road To Victory, Hard Truck 2 King Of The Road
