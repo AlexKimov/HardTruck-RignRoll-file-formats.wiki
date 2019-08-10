@@ -4,8 +4,6 @@
 
 **Ссылки**
 
-* Скрипт для перевода из формата **RAW** в формат изображения **BMP** 010 Editor. [Открыть](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/blob/master/scripts/RawToBMP.1sc)
-* Скрипт конвертирует .RAW (карта высот) файл в .obj. [Открыть](https://github.com/AlexKimov/HardTruck-RignRoll-file-formats/blob/master/scripts/RawToObj.1sc)
 
 ## Оглавление
 **1.** [Введение](#Введение)
